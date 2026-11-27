@@ -1,12 +1,12 @@
 :root {
-  /* Troque estes valores pelas cores e fonte do Figma (Dev Mode) */
-  --cor-primaria: #1f3a8a;
-  --cor-primaria-escura: #172b66;
-  --cor-fundo: #f4f6fa;
+
+  --cor-primaria: #7c3aed;
+  --cor-primaria-escura: #5b21b6;
+  --cor-fundo: #f5f3ff;
   --cor-superficie: #ffffff;
   --cor-texto: #1f2937;
   --cor-texto-suave: #6b7280;
-  --cor-borda: #d9dee8;
+  --cor-borda: #ddd6f3;
   --cor-perigo: #c62828;
   --raio: 8px;
   --fonte: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -137,7 +137,7 @@ a {
 }
 
 .botao-secundario:hover {
-  background: #eef2f9;
+  background: #ede9fe;
 }
 
 .botao-perigo {
@@ -201,7 +201,7 @@ a {
 
 .mensagem-vazio,
 .mensagem-carregando {
-  background: #eef2f9;
+  background: #ede9fe;
   color: var(--cor-texto-suave);
 }
 
@@ -225,7 +225,7 @@ a {
 }
 
 .tabela th {
-  background: #eef2f9;
+  background: #ede9fe;
   font-size: 0.85rem;
   text-transform: uppercase;
   letter-spacing: 0.03em;
@@ -233,7 +233,7 @@ a {
 }
 
 .tabela tbody tr:hover {
-  background: #f8f9fc;
+  background: #faf8ff;
 }
 
 .acoes {

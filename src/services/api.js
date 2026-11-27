@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8080';
+const API_URL = (import.meta.env.VITE_API_URL || 'http://localhost:8080').replace(/\/$/, '');
 const BASE_URL = `${API_URL}/api/points`;
 
 const CABECALHOS_JSON = { 'Content-Type': 'application/json' };
@@ -16,7 +16,9 @@ async function requisitar(url, opcoes) {
     let mensagem = `Erro ${resposta.status} ao comunicar com a API.`;
     try {
       const corpo = await resposta.json();
-      if (corpo.mensagem) mensagem = corpo.mensagem;
+      if (corpo.mensagem || corpo.message) {
+        mensagem = corpo.mensagem || corpo.message;
+      }
     } catch {
       // resposta sem JSON: mantém a mensagem padrão
     }
