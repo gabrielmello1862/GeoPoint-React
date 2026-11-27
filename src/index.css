@@ -1,11 +1,11 @@
 :root {
-
+ 
   --cor-primaria: #7c3aed;
   --cor-primaria-escura: #5b21b6;
   --cor-fundo: #f5f3ff;
   --cor-superficie: #ffffff;
-  --cor-texto: #1f2937;
-  --cor-texto-suave: #6b7280;
+  --cor-texto: #000000;
+  --cor-texto-suave: #404347;
   --cor-borda: #ddd6f3;
   --cor-perigo: #c62828;
   --raio: 8px;
@@ -234,39 +234,7 @@ a {
 
 .tabela tbody tr:hover {
   background: #faf8ff;
-}
-
-.acoes {
-  display: flex;
-  gap: 0.4rem;
-  flex-wrap: wrap;
-}
-
-.acoes .botao {
-  padding: 0.3rem 0.65rem;
-  font-size: 0.85rem;
-}
-
-/* Detalhe */
-.detalhe {
-  display: grid;
-  grid-template-columns: 9rem 1fr;
-  gap: 0.5rem 1rem;
-  margin: 0 0 1.25rem;
-}
-
-.detalhe dt {
-  font-weight: 600;
-  color: var(--cor-texto-suave);
-}
-
-.detalhe dd {
-  margin: 0;
-  word-break: break-word;
-}
-
-/* Celular: a tabela vira uma lista de cartões, sem rolagem horizontal */
-@media (max-width: 640px) {
+dth: 640px) {
   .tabela thead {
     display: none;
   }
